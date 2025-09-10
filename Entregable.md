@@ -1,7 +1,8 @@
 # Equipo Victus
 
 ## Logo
-![alt](https://github.com/Valenciavm/CABA-Pro/blob/main/src/main/resources/images/Logo.png)
+<img src="https://github.com/Valenciavm/CABA-Pro/blob/main/src/main/resources/images/Logo.png" alt="Logo" width="150"/>
+
 
 # Modelo Verbal — CABA Pro
 
