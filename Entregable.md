@@ -1,7 +1,7 @@
-
+# Equipo Victus
 
 ## Logo
-<img width="443" height="598" alt="Logo" src="https://github.com/user-attachments/assets/89c29fcd-8001-449a-a9e0-f0b4a3aefaf2" />
+![alt](https://github.com/Valenciavm/CABA-Pro/blob/main/src/main/resources/images/Logo.png)
 
 ## Modelo verbal
 - Un Administrador crea Partidos.
@@ -13,3 +13,19 @@
 
 
 ## Diagramas C4
+
+### Diagrama de contexto
+![alt](https://github.com/Valenciavm/CABA-Pro/blob/main/src/main/resources/images/Context_Diagram.drawio.png)
+
+### Diagrama de contenedores
+
+![alt](https://github.com/Valenciavm/CABA-Pro/blob/main/src/main/resources/images/Container_Diagram_CABA.drawio.png)
+
+### Diagrama de componentes
+
+![alt](https://github.com/Valenciavm/CABA-Pro/blob/main/src/main/resources/images/Components_diagram_CABA.drawio.png)
+
+
+### Diagrama dde clases
+
+![alt](https://github.com/Valenciavm/CABA-Pro/blob/main/src/main/resources/images/Clases_Diagram_CABA.drawio.png)
