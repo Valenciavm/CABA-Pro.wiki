@@ -7,7 +7,7 @@
 
 ## Propósito
 CABA Pro es un sistema web para **planear, asignar y administrar partidos** de baloncesto, **gestionar árbitros** (perfiles, escalafón y especialidades), **organizar canchas** y **controlar la asignación** del equipo arbitral requerido por partido (principal y auxiliares).  
-Incluye **registro e inicio de sesión**, **roles y permisos**, y **vistas administrativas** para operar el calendario y las designaciones como la generaciónd e sus tarifas.
+Incluye **registro e inicio de sesión**, **roles y permisos**, y **vistas administrativas** para operar el calendario y las designaciones como la generación de sus tarifas. Este sistema busca centralizar y automatizar el proceso de creación de partidos y torneos, aumentando su eficiencia y colocando todo lo que necesita una dministrador para un buen partido o torneo de basketball.
 
 ---
 
