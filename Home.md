@@ -12,7 +12,7 @@ Nuestro sistema permite realizar la gestión de partidos, asignar arbitraje, con
 
 - **Martín Valencia**  
 - **César Montoya**  
-- **Miguel Ángel**
+- **Migel Ángel**
 
 ---
 
